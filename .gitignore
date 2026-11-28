@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+creditcard_2023.csv
